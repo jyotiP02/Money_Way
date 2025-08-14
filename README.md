@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -68,3 +69,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `yarn build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+=======
+# Money_Way
+Money Tracker App (MERN Stack) – Built a full-stack personal finance tracker with user authentication, CRUD operations for income/expenses, category-based filtering, and interactive charts for expense analysis, using MongoDB, Express.js, React.js, Node.js, and JWT.
+>>>>>>> f015cdc0b324f7d3106dc3130614062b66ef203b
+"# money_Way" 
